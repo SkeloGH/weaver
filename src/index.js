@@ -38,7 +38,7 @@ class Weaver {
    * @returns {this} this
    */
   _configure(config) {
-    this.logging = logging('Weaver');
+    this.logging = logging('Weaver:core');
     this.queries = config.queries;
     this.dataClients = config.dataClients;
     this.jsonConfig = config.jsonConfig;
@@ -134,8 +134,8 @@ class Weaver {
 if (require.main === module) {
   const weaver = new Weaver(require('./config'));
   weaver.run((result) => {
-    logging('Result', result);
-    logging('Done');
+    weaver.logging('Result', result);
+    weaver.logging('Done');
     weaver.disconnect(process.exit);
   });
 }

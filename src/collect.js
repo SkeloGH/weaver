@@ -35,7 +35,7 @@ class WeaverCollect {
    * @returns {this} WeaverCollect instance
    */
   _configure(config) {
-    this.logging = logging('WeaverCollect');
+    this.logging = logging('Weaver:collect');
     // this.dataClients = config.dataClients;
     this.dataSources = config.dataClients.filter((client) => client.config.type === 'source');
     return this;

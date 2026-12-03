@@ -35,7 +35,7 @@ class WeaverDigest {
    * @returns {this} - instance of WeaverDigest
    */
   _configure(config) {
-    this.logging = logging('WeaverDigest');
+    this.logging = logging('Weaver:digest');
     this.dataClients = config.dataClients;
     this.jsonConfig = config.jsonConfig;
     this.dataSources = this.dataClients.filter((client) => client.config.type === 'source');
