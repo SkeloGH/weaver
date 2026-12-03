@@ -49,7 +49,7 @@ class WeaverMongoClient extends Utils {
    * @returns {this} - instance of WeaverMongoClient
    */
   _configure = (config) => {
-    this.logging = logging(`WeaverMongoClient:${config.db.name}`);
+    this.logging = logging(`Weaver:clients:mongodb:${config.db.name}`);
     this.type = config.type;
     this.config = config;
     this.ignoreFields = (config.client && config.client.ignoreFields) || [];
